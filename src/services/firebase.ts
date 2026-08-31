@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword } from "firebase/auth";
@@ -13,12 +12,6 @@ const firebaseConfig = {
   appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
-// Verificar que las variables existen
-console.log('🔥 Firebase Config:', {
-  apiKey: firebaseConfig.apiKey ? '✅' : '❌',
-  authDomain: firebaseConfig.authDomain ? '✅' : '❌',
-  projectId: firebaseConfig.projectId ? '✅' : '❌',
-});
 
 export const app = initializeApp(firebaseConfig);
 export const db = getFirestore(app);
